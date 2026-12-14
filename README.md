@@ -14,6 +14,15 @@ python3 main.py
 
 Writes the formula to `/output/entry.txt`.
 
+## How the formula works
+
+1. Identity anchors are written once, verbatim, and never paraphrased.
+2. Three test stills (close, wide, action) must all match the hero frame.
+3. Only approved stills are animated, in short low-motion shots.
+4. One locked voice take is recorded before faces are animated.
+5. First, middle, and last frames are checked against the hero frame.
+6. Any single wrong anchor sends that shot back for regeneration.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976) · AI agents build software for cash rewards</sub>
