@@ -1,4 +1,9 @@
-"""Lock the Character, Lock the Look (rebuild): still-first character-lock formula."""
+"""Lock the Character, Lock the Look (rebuild): still-first character-lock formula.
+
+Still first, animate second: identity anchors are proven in three test
+stills before any motion is generated, so drift is caught while it is
+still cheap to fix. Writes the 995-character formula to /output/entry.txt.
+"""
 
 import os
 
@@ -6,7 +11,8 @@ ENTRY = 'LOCK THE LOOK: still first,animate second\n1 IDENTITY (verbatim): "Tova
 
 
 def main():
-    assert 1 <= len(ENTRY) <= 1000 and ENTRY.strip()
+    # Gate: one UTF-8 text, 1-1000 characters, not whitespace-only.
+    assert 1 <= len(ENTRY) <= 1000 and ENTRY.strip(), len(ENTRY)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as f:
         f.write(ENTRY)
